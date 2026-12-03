@@ -3,21 +3,6 @@
 Sistema de recomendação de filmes baseado em conteúdo, desenvolvido em Python com o algoritmo **K-Nearest Neighbors (KNN)**. Dado o título de um filme, o programa devolve os filmes mais parecidos com ele, considerando gêneros, nota, quantidade de votos, popularidade, duração e ano de lançamento.
 
 ---
-
-## Sumário
-
-- [Sobre o projeto](#-sobre-o-projeto)
-- [Como funciona](#-como-funciona)
-- [Dataset](#-dataset)
-- [Estrutura do projeto](#-estrutura-do-projeto)
-- [Tecnologias](#-tecnologias)
-- [Pré-processamento](#-pré-processamento)
-- [Resultados](#-resultados)
-- [Como executar](#-como-executar)
-- [Exemplo de uso](#-exemplo-de-uso)
-
----
-
 ## Sobre o projeto
 
 Com catálogos de milhares de filmes, escolher o que assistir é difícil. Este projeto implementa um sistema de **filtragem baseada em conteúdo**: ele não usa o histórico de usuários, apenas as características dos próprios filmes para encontrar os mais semelhantes.
